@@ -1,1 +1,2 @@
-Welcome to the FlexSensors-Midterm proposal.
+#Welcome to the FlexSensors-Midterm proposal.
+This project focuses on reading the varying resistance of three Spectra Symboflex flex sensors as they are flexed while attached to the pointer finger, middle finger, and thumb of a right handed glove. The flex sensors work by applying a constant voltage through the sensor and reading the changing output based on the increased resistance as the sensors are bent. 
