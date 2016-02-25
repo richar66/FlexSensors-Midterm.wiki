@@ -1,7 +1,7 @@
 #Flex Sensors Midterm Proposal
 This project focuses on reading the varying resistance of three Spectra Symboflex flex sensors as they are flexed while attached to the pointer finger, middle finger, and thumb of a right handed glove. The flex sensors work by applying a constant voltage through the sensor and reading the changing output based on the increased resistance as the sensors are bent. 
 
- For my midterm, if only the thumb is bent, a blue LED will light up, if the thumb and pointer finger are bent a blue and yellow LED will light up, if a thumb, pointer finger, and middle finger are bent a blue, yellow and red light will turn on. If no fingers are bent a green LED will turn on.
+ For my midterm, if only the thumb is bent, a blue LED will light up, if the thumb and pointer finger are bent a blue and yellow LED will light up, if a thumb, pointer finger, and middle finger are bent a blue, yellow and red light will turn on and if the middle finger and thumb are bent a blue and red light will turn on. If no fingers are bent a green LED will turn on.
 
 For my group’s final project, the flex sensors will be used to detect clicking and scrolling of a bluetooth mouse.  Flexing the thumb will execute a “click”, if the pointer finger is bent while clicking it will send a left-click signal, if the pointer and middle fingers are bent while clicking it will send a right-click signal, and if no fingers are extended while clicking it will act as scrolling techniques such as the grab and scroll on a pdf.
 
