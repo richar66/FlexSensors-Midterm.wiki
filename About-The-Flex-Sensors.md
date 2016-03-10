@@ -18,6 +18,6 @@ Flex sensors are commonly used in toys, gaming devices, safety switches, robotic
 
 
 Sources:
-[Data Sheet](http://www.spectrasymbol.com/wp-content/themes/spectra/images/datasheets/FlexSensor.pdf)
 
+[Data Sheet](http://www.spectrasymbol.com/wp-content/themes/spectra/images/datasheets/FlexSensor.pdf)
 [Spectra Symbol Catalog Page](http://www.spectrasymbol.com/flex-sensor)
