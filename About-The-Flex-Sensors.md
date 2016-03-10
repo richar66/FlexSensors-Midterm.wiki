@@ -1,9 +1,9 @@
 #Spectra Symbol Flex Sensors
-Flex sensors can come from many different brands, for this project Spectra Symbol flex sensors are used. They can be purchased in a variety of sizes ranging from one to five inches. The sensors can be uni-directional or bi-directional and go from about 10k ohms (+/- 30%) when flat to at least twice the flat resistance when fully bent. A 2.2 inch one and two 4.4 inch sensors are used here for the thumb, pointer and middle finger respectively. All three are uni-directional and can be seen in the image below.  
+Flex sensors can come from many different brands, for this project Spectra Symbol flex sensors are used. They can be purchased in a variety of sizes ranging from one to five inches. The sensors can be uni-directional or bi-directional and go from about 10k ohms (+/- 30%) when flat to at least twice the flat resistance when fully bent. A 2.2 inch one and two 4.4 inch sensors are used here for the thumb, pointer and middle finger respectively. All three are uni-directional and can be seen in the image below. For the bend to be detected the side with the squares needs to be facing out in the bend.
 
 ![](https://github.com/richar66/FlexSensors-Midterm/blob/master/flexsensors.png)
 
-The sensors are very durable, effected for a life cycle of >one million bends. They are accurate and within a temperature range of -35 degrees Celsius to 80 degrees Celsius.
+The sensors are very durable, effective for a life cycle of >one million bends. They are accurate and within a temperature range of -35 degrees Celsius to 80 degrees Celsius.
 
 ##How to Purchase
 The Spectra Symbol flex sensors can be purchased through Amazon, SparkFun, Mouser Electronics, or DigiKey. Spectra Symbol can also customize sensors for specific uses. The 2.2” sensors cost $7.95 and the 4.4” sensors cost $12.95. 
