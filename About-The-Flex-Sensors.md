@@ -8,6 +8,9 @@ The sensors are very durable, effected for a life cycle of >one million bends. T
 ##How to Purchase
 The Spectra Symbol flex sensors can be purchased through Amazon, SparkFun, Mouser Electronics, or DigiKey. Spectra Symbol can also customize sensors for specific uses. The 2.2” sensors cost $7.95 and the 4.4” sensors cost $12.95. 
 
+## Common Uses
+Flex sensors are commonly used in toys, gaming devices, safety switches, robotics, measuring devices and more. The uni-directional or bi-directional options allow for an even wider variety of uses. In this project they are used to detect finger bend so uni-directional is preferred.
+
 
 
 
