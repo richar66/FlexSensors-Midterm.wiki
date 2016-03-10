@@ -1,4 +1,4 @@
-##Materials and Costs
+##Required Materials and Costs
 Here is a list of materials used in this project and their costs. All costs were found at Amazon. Some things can be purchased cheaper when buying together (like a starter kit with a breadboard, wires, and resistors) or by shopping around. 
 + Arduino uno: ~$20
 + 2.2" Flex Sensor: $7.95
