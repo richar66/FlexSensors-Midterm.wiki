@@ -4,3 +4,9 @@ Flex sensors can come from many different brands, for this project Spectra Symbo
 ![](https://github.com/richar66/FlexSensors-Midterm/blob/master/flexsensors.png)
 
 The sensors 
+
+
+
+Sources:
+http://www.spectrasymbol.com/wp-content/themes/spectra/images/datasheets/FlexSensor.pdf
+http://www.spectrasymbol.com/flex-sensor
