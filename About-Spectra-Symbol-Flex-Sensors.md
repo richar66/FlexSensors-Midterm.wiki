@@ -5,4 +5,4 @@ Flex sensors can come from many different brands, for this project Spectra Symbo
 
 
 
-![](https://github.com/richar66/FlexSensors-Midterm/blob/master/flexsensor.png)
+![](https://github.com/richar66/FlexSensors-Midterm/blob/master/flexsensors.png)
