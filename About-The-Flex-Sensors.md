@@ -17,7 +17,7 @@ Flex sensors are commonly used in toys, gaming devices, safety switches, robotic
 
 
 
-[Base Code](https://github.com/richar66/FlexSensors-Midterm/wiki/Base-Code) [Circuit](https://github.com/richar66/FlexSensors-Midterm/wiki/Circuit) [Code](https://github.com/richar66/FlexSensors-Midterm/wiki/Code) [Functionality](https://github.com/richar66/FlexSensors-Midterm/wiki/Functionality) [Materials](https://github.com/richar66/FlexSensors-Midterm/wiki/Materials)
+[Base Code](https://github.com/richar66/FlexSensors-Midterm/wiki/Base-Code) 
 
 
 
