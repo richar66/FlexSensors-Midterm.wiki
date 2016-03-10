@@ -7,6 +7,6 @@ Here is a list of materials used in this project and their costs, some things ca
 + Two Mini Breadboards: ~$5.99 each
 + Wires: ~$4 
 + Resistors(four 220 ohm, six 1k ohm): ~$10 for a large assorted pack
-++ Total: ~$79
++ Total: ~$79
 
 [Home](https://github.com/richar66/FlexSensors-Midterm/wiki)
