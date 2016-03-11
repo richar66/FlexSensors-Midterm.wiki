@@ -26,3 +26,5 @@ Sources:
 [Data Sheet](http://www.spectrasymbol.com/wp-content/themes/spectra/images/datasheets/FlexSensor.pdf)
 
 [Spectra Symbol Catalog Page](http://www.spectrasymbol.com/flex-sensor)
+
+Citation: [1]S.  SYMBOL, "Flex Sensor Manufacturers | Spectra Symbol", Spectrasymbol.com, 2016. [Online]. Available: http://www.spectrasymbol.com/flex-sensor. [Accessed: 15- Feb- 2016].
