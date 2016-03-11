@@ -9,4 +9,4 @@ The base code used for this project was simply to read in the changing resistanc
 
 
 [Base Code Source:](http://bildr.org/2012/11/flex-sensor-arduino/)
-Accessed 2/10/16
+[2]"bildr  » Sensing A Bend With A Flex Sensor + Arduino", bildr, 2012. [Online]. Available: http://bildr.org/2012/11/flex-sensor-arduino/. [Accessed: 18- Feb- 2016].
