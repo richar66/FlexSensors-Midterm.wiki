@@ -11,6 +11,7 @@ A demo video of the working project can be viewed at the YouTube link below.
 [Demo Video](https://www.youtube.com/watch?v=10ivKQvGcbI)
 
 Below are some images of the working project, particularly all fingers bent and no fingers bent. Unlike the demo, the glove is not worn in the images but the fingers are bent while the glove is on a table.
+
 ![No Fingers Bent](https://github.com/richar66/FlexSensors-Midterm/blob/master/noFingers.JPG)
 ![All Fingers Bent](https://github.com/richar66/FlexSensors-Midterm/blob/master/AllFingers.JPG)
 
