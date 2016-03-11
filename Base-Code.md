@@ -1,5 +1,7 @@
 The base code used for this project was simply to read in the changing resistance through the changing voltage. The code can be seen below. It includes a mapping to make the range of voltage inputs on the serial monitor lower but this can also be achieved by using a smaller resistance, like 2k ohms, rather than something higher like 10k ohms which is used with the base code example. Voltage divider is the key to using this set up so depending on the input voltage for each sensor different resistors can be used for different circuits. 
 
+My project doesn't use the mapping and only uses the method of reading in the changing voltage and printing the voltage on the serial monitor. Everything else in the code is original and can be seen on the code page or the actual Arduino file is [here.](https://github.com/richar66/FlexSensors-Midterm/blob/master/_3flexSensorFinal.ino)
+
 
 ![Screen shot of the base code](https://github.com/richar66/FlexSensors-Midterm/blob/master/BaseCode.png)
 
