@@ -7,7 +7,7 @@ Blue, yellow, red, and green.
 + Blue, Yellow, and Red is for bent pointer, middle and thumb, which will be for a double click
 + Green is for no fingers bent, which is used to judge a waiting period until the user does something
 
-A demo video of the working project can be viewed at the YouTube link below.
+A demo video of the working project can be viewed at the YouTube here:
 [Demo Video](https://www.youtube.com/watch?v=10ivKQvGcbI)
 
 Below are some images of the working project, particularly all fingers bent and no fingers bent. Unlike the demo, the glove is not worn in the images but the fingers are bent while the glove is on a table.
