@@ -1,7 +1,7 @@
 ##Welcome to the FlexSensors-Midterm wiki!
 ###Below are links to navigate the pages.
 
-+ [About The Flex Sensors](https://github.com/richar66/FlexSensors-Midterm/wiki/About-Spectra-Symbol-Flex-Sensors)
++ [About The Flex Sensors](https://github.com/richar66/FlexSensors-Midterm/wiki/About-The-Flex-Sensors)
 + [Base Code](https://github.com/richar66/FlexSensors-Midterm/wiki/Base-Code)
 + [Circuit](https://github.com/richar66/FlexSensors-Midterm/wiki/Circuit)
 + [Code](https://github.com/richar66/FlexSensors-Midterm/wiki/Code)
