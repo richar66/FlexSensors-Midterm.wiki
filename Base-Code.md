@@ -7,6 +7,8 @@ My project doesn't use the mapping and only uses the method of reading in the ch
 
 [Base Code in Arduino](https://github.com/richar66/FlexSensors-Midterm/blob/master/BaseCode.ino)
 
+The use of this code can be seen [here](https://github.com/richar66/FlexSensors-Midterm/blob/master/_3flexSensorTest.ino) in my testing file as well as at the start of my final code. The testing is used to figure out what threshold values to use to determine if a finger is bent or not.
+
 [Next Page: Circuit](https://github.com/richar66/FlexSensors-Midterm/wiki/Circuit)
 
 
